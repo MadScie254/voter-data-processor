@@ -1,0 +1,20 @@
+2025-09-17 12:22:27,111 - INFO - Dataset contains 1,048,575 voter records
+2025-09-17 12:22:27,112 - INFO - Starting dataset processing
+2025-09-17 12:22:27,353 - INFO - Created new file: DAGORETTI_NORTH.csv
+2025-09-17 12:22:27,359 - INFO - Created new file: DAGORETTI_SOUTH.csv
+2025-09-17 12:22:27,361 - INFO - Created new file: EMBAKASI_CENTRAL.csv
+2025-09-17 12:22:27,364 - INFO - Created new file: EMBAKASI_EAST.csv
+2025-09-17 12:22:27,377 - INFO - Created new file: EMBAKASI_NORTH.csv
+2025-09-17 12:22:27,381 - INFO - Created new file: EMBAKASI_SOUTH.csv
+2025-09-17 12:22:27,383 - INFO - Created new file: EMBAKASI_WEST.csv
+2025-09-17 12:22:27,386 - INFO - Created new file: KAMUKUNJI.csv
+2025-09-17 12:22:27,411 - INFO - Created new file: KASARANI.csv
+2025-09-17 12:22:27,414 - INFO - Created new file: KIBRA.csv
+2025-09-17 12:22:27,457 - INFO - Created new file: LANGATA.csv
+2025-09-17 12:22:27,507 - INFO - Created new file: MAKADARA.csv
+2025-09-17 12:22:27,521 - INFO - Created new file: MATHARE.csv
+2025-09-17 12:22:27,556 - INFO - Created new file: ROYSAMBU.csv
+2025-09-17 12:22:27,609 - INFO - Created new file: RUARAKA.csv
+2025-09-17 12:22:27,612 - INFO - Created new file: STAREHE.csv
+2025-09-17 12:22:27,635 - INFO - Created new file: WESTLANDS.csv
+2025-09-17 12:23:09,500 - INFO - Processing completed in 44.40 seconds
